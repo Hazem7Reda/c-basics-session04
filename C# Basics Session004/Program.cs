@@ -52,8 +52,13 @@
             //TryGetPrice("Clean code");
             /*-----------------------------------------*/
 
-            PrintBookInfo("clean code");
+            // PrintBookInfo("clean code");
+            /*-----------------------------------------*/
+            // PrintBookInfo(pages: 300, title: "Clean Code");
 
+            /*-----------------------------------------*/
+
+            PrintAllTitles("Clean Code", "Code Clean");
 
         }
 
@@ -123,14 +128,29 @@
         //}
         /*-----------------------------------------*/
 
-       static  void PrintBookInfo(string title, int pages = 300)
-       {
-            Console.WriteLine($"Title: {title} BookPages:{pages}");
-       }
+        //static  void PrintBookInfo(string title, int pages = 300)
+        //{
+        //     Console.WriteLine($"Title: {title} BookPages:{pages}");
+        //}
+        /*-----------------------------------------*/
 
 
+        //static void PrintBookInfo(string title, int pages = 300)
+        //{
+        //    Console.WriteLine($"Title: {title} BookPages:{pages}");
+        //}
 
+        /*-----------------------------------------*/
 
+        static void PrintAllTitles(params string[] titles)
+        {
+
+            foreach (var item in titles)
+            {
+                
+                Console.WriteLine(item); 
+            }
+        }
 
 
 
