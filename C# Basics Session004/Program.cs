@@ -50,6 +50,11 @@
             /*-----------------------------------------*/
 
             //TryGetPrice("Clean code");
+            /*-----------------------------------------*/
+
+            PrintBookInfo("clean code");
+
+
         }
 
         /*-----------------------------------------*/
@@ -118,11 +123,10 @@
         //}
         /*-----------------------------------------*/
 
-       void PrintBookInfo(string title, int pages = 300)
-        {
-
-
-        }
+       static  void PrintBookInfo(string title, int pages = 300)
+       {
+            Console.WriteLine($"Title: {title} BookPages:{pages}");
+       }
 
 
 
